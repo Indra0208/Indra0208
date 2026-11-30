@@ -1,0 +1,6 @@
+{
+  "name": "Earnest Stage Studio",
+  "description": "BTEC Unit 16 Digital 2D and 3D Graphics portfolio and interactive production studio for Oscar Wilde's The Importance of Being Earnest (Act 1).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
